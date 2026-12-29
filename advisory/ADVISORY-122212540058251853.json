@@ -1,0 +1,27 @@
+{
+  "advisory_id": "META-WB-122212540058251853",
+  "title": "WhatsApp Chat Lock Cross-Platform Authentication Bypass via Media Share/Forward Pipeline",
+  "researcher": "Dusan Balesevic (Meta Whitehat Researcher Handle: Mark House)",
+  "vendor": "Meta Platforms, Inc. (WhatsApp)",
+  "report_reference": "122212540058251853",
+  "reported_date": "2025-08-07T09:30:40Z",
+  "initial_triage_confirmed": "2025-08-07T18:55:35Z",
+  "status": "Patched / Remediated Upstream",
+  "bounty_program": "Meta Bug Bounty Program (Recorded Researcher Data Offset: $200)",
+  "cwe": [
+    "CWE-287: Improper Authentication",
+    "CWE-863: Incorrect Authorization"
+  ],
+  "affected_platforms": [
+    {
+      "product": "WhatsApp for Android",
+      "environment": "Samsung Galaxy A54, Android 15",
+      "version": "Stable production build (August 2025)"
+    },
+    {
+      "product": "WhatsApp Desktop",
+      "environment": "Windows 11 Desktop (Linked Companion Client)",
+      "version": "Stable production build (August 2025)"
+    }
+  ]
+}
