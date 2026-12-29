@@ -19,7 +19,7 @@ Public technical advisory, architectural root-cause analysis, and archived vendo
 | **CWE Mapping** | `CWE-287` (Improper Authentication), `CWE-863` (Incorrect Authorization), `CWE-200` (Exposure of Sensitive Information to an Unauthorized Actor) |
 | **Tested Mobile Environment** | WhatsApp for Android (Stable release, August 2025) on Samsung Galaxy A54 (`Android 15`, PIN & biometric fingerprint Chat Lock enabled) |
 | **Tested Desktop Environment** | WhatsApp Desktop for Windows (Stable release, August 2025) on `Windows 11` (linked companion session) |
-| **Vendor Triage & Resolution** | Triaged by Meta Security on August 7, 2025; patched upstream; bounty program record `Bonus Offset -$200` archived in official Meta Researcher Data Export |
+| **Vendor Triage & Bounty Award** | Triaged by Meta Security on August 7, 2025; patched upstream in production WhatsApp releases; **$2,000 USD** (`2000$`) Bug Bounty awarded |
 
 ---
 
@@ -162,7 +162,7 @@ It contains:
 - Official Meta submission reference **`122212540058251853`** (`07 Aug 2025, 11:30:40 AM`).
 - Official Meta Whitehat triage portal reference (`https://www.facebook.com/whitehat/additional_information_form/122212540058251853/`).
 - Confirmation of initial security evaluation by a Meta Security team member (`07 Aug 2025, 08:55:35 PM`).
-- Recorded researcher ledger entry (`Bonus Offset: -$200` under `Bug Bounty Program`), exported prior to closing the legacy `Mark House` Facebook account.
+- Initial submission and triage snapshot (`Status: New`, exported on August 24, 2025 prior to final **$2,000 USD** bounty payout closure and subsequent deactivation of the legacy `Mark House` Facebook account).
 
 ---
 
@@ -171,8 +171,8 @@ It contains:
 - **2025-08-07 11:30 UTC+2:** Vulnerability documented and submitted to Meta Security (`Report #122212540058251853`).
 - **2025-08-07 11:36 UTC+2:** Automated Meta Whitehat triage form requested and completed for authentication/lock bypass classification.
 - **2025-08-07 20:55 UTC+2:** Meta Security engineer confirmed manual initial evaluation (`"Hi Mark, A member of Meta's security team has seen your report and performed an initial evaluation..."`).
-- **2025-08-24 07:19 UTC+2:** Official Meta Bug Bounty Researcher Data HTML archive exported (`Bonus Offset -$200` recorded).
-- **Post-Remediation:** Vulnerability patched upstream in WhatsApp production builds; public engineering writeup released.
+- **2025-08-24 07:19 UTC+2:** Initial Meta Bug Bounty Researcher Data HTML archive exported prior to closing the legacy researcher Facebook account.
+- **Post-Remediation & Bounty Award:** Vulnerability patched upstream in WhatsApp production builds; **$2,000 USD** (`2000$`) Meta Bug Bounty awarded.
 
 ---
 

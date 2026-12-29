@@ -7,7 +7,7 @@
   "reported_date": "2025-08-07T09:30:40Z",
   "initial_triage_confirmed": "2025-08-07T18:55:35Z",
   "status": "Patched / Remediated Upstream",
-  "bounty_program": "Meta Bug Bounty Program (Recorded Researcher Data Offset: $200)",
+  "bounty_program": "Meta Bug Bounty Program ($2,000 USD Bounty Awarded)",
   "cwe": [
     "CWE-287: Improper Authentication",
     "CWE-863: Incorrect Authorization"
